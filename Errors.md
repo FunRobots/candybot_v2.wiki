@@ -1,17 +1,17 @@
 ## OSError: [Errno 121] Remote I/O error
 
-    ``root@f404f901d963:~/catkin_ws# rosrun coffebot motion_body_controller.py`
+    root@f404f901d963:~/catkin_ws# rosrun coffebot motion_body_controller.py`
 
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFA`
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFB`
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFC`
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFD`
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x04 to register 0x01`
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x01 to register 0x00`
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Read 0x01 from register 0x00`
-    `DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x01 to register 0x00`
-    `Traceback (most recent call last):`
-      `File "/root/catkin_ws/src/coffebot/scripts/motion_body_controller.py", line 14, in <module>`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFA`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFB`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFC`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x00 to register 0xFD`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x04 to register 0x01`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x01 to register 0x00`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Read 0x01 from register 0x00`
+    DEBUG:Adafruit_I2C.Device.Bus.1.Address.0X40:Wrote 0x01 to register 0x00`
+    Traceback (most recent call last):`
+      File "/root/catkin_ws/src/coffebot/scripts/motion_body_controller.py", line 14, in <module>`
         `body = Body(_d_SERVO_ADDRESS=3, _emotion='neutral')`
       `File "/root/catkin_ws/src/coffebot/src/coffebot/motion/body/body_controller.py", line 22, in __init__`
         `self.d_servo = Servo(address =_d_SERVO_ADDRESS)`
